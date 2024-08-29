@@ -1,4 +1,4 @@
 ```
-$ pkg_admin fetch-pkg-vulnerabilities
-$ pkg_admin audit
+$ /path_with_pkgsrc/sbin/pkg_admin fetch-pkg-vulnerabilities
+$ /path_with_pkgsrc/sbin/pkg_admin audit
 ```
